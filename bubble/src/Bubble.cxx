@@ -421,7 +421,11 @@ int main(int argc, char** argv) {
                    // If bubble is broken, pressure = 0; otherwise pressure =
                    // pref
                    return b.broken ? 0 : pref;
-                 }) |
+                 },
+                 // small strain hypothesis: the pressure is applied along the
+                 // normals of the boundary in the initial configuration and
+                 // does not follow the deformation, as this test expects
+                 true) |
                  or_die) |
         or_die;
   }
