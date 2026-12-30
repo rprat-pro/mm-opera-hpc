@@ -87,3 +87,11 @@ This example illustrates the simulation of a UO₂ polycrystalline microstructur
 ![Cermet Case](img/cermet/cermet.png)
 
 More details in [cermet/README.md](./cermet/README.md)
+
+## License
+
+The test cases are distributed under the [LGPL-3.0](LICENSE) license.
+
+Copyright (C) 2024-present CEA.
+
+This license does not cover the scripts `cermet/mesh/5grains.py`, `mesh/mesh_opera.py`, `polycrystal/mesh/5crystals.py` and `polycrystal/mesh/1000crystals.py`, adapted from the examples of Mérope and subject to [its own license](https://github.com/MarcJos/Merope/blob/main/Licence.txt).

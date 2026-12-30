@@ -6,6 +6,9 @@
  * This program simulates the mechanical behavior of a material containing
  * bubbles under pressure. It identifies which bubbles are likely to break based
  * on the principal stress field around them.
+ * \copyright Copyright (C) 2024-present CEA.
+ * Use, modification and distribution are subject to the GNU Lesser General
+ * Public License (LGPL), Version 3.0. (See accompanying file LICENSE)
  */
 
 #include <cstdlib>
