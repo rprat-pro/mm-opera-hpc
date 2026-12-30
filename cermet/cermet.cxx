@@ -1,3 +1,13 @@
+/*!
+ * \file   cermet.cxx
+ * \brief  Simulation of a Representative Volume Element (RVE) of a UO2
+ * polycrystal with metallic interfaces at the grain boundaries, see the
+ * README.md file
+ * \copyright Copyright (C) 2024-present CEA.
+ * Use, modification and distribution are subject to the GNU Lesser General
+ * Public License (LGPL), Version 3.0. (See accompanying file LICENSE)
+ */
+
 #include <fstream>
 #include <cstdlib>
 #include <optional>

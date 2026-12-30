@@ -6,6 +6,9 @@
  *
  * This file provides utilities to extract and analyze stress fields from
  * finite element simulations.
+ * \copyright Copyright (C) 2024-present CEA.
+ * Use, modification and distribution are subject to the GNU Lesser General
+ * Public License (LGPL), Version 3.0. (See accompanying file LICENSE)
  */
 
 #include <TFEL/Math/stensor.hxx>

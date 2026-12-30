@@ -4,6 +4,9 @@
  * manipulating bubble data
  * \author Thomas Helfer
  * \date   29/09/2024
+ * \copyright Copyright (C) 2024-present CEA.
+ * Use, modification and distribution are subject to the GNU Lesser General
+ * Public License (LGPL), Version 3.0. (See accompanying file LICENSE)
  */
 
 #include <cmath>
