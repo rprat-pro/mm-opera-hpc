@@ -5,7 +5,7 @@ This directory groups together the various test cases implemented as part of the
 ## Installation using Spack [recommended]
 
 ```bash
-git clone --depth=2 --branch=v1.2.2 https://github.com/spack/spack.git
+git clone --depth=2 --branch=v1.2.3 https://github.com/spack/spack.git
 source spack/share/spack/setup-env.sh
 spack repo update builtin --branch develop
 ```
